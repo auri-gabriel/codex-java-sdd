@@ -1,0 +1,8 @@
+---
+name: create-tasks
+description: Decompose an existing PRD and TechSpec into incremental implementation tasks.
+argument-hint: --prd feature-slug
+---
+
+Require `prd.md` and `techspec.md` under `tasks/prd-[slug]/`. Read `AGENTS.md`, applicable rules, and both documents. Inventory requirements, `CA-*` criteria, decisions, components, tests, and applicable skills. Propose up to ten tasks in dependency order and wait for approval. Then fill the task templates, create `tasks.md` and sequential `task_[num].md` files, map every criterion and test case, and report the generated files.
+
