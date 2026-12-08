@@ -1,6 +1,6 @@
 # Project instructions
 
-This repository contains the reusable, English-language Codex configuration for a specification-driven development workflow.
+This repository contains the reusable, Codex configuration for a specification-driven development workflow.
 
 ## Instruction files
 
