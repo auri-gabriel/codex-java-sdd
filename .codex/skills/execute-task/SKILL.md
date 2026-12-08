@@ -4,5 +4,5 @@ description: Implement the next incomplete task from a PRD, TechSpec, and task p
 argument-hint: --prd feature-slug
 ---
 
-Read the next incomplete task and its subtasks, criteria, dependencies, and tests. Read `AGENTS.md` and applicable rules, inspect the repository and build commands, implement subtasks in order, and run the required validations. Mark completed subtasks, tests, and task tracking files. Clean up only services started by this run.
+Require `tasks/prd-[slug]/prd.md`, `techspec.md`, `tasks.md`, and the next incomplete `task_[num].md`. If any prerequisite is missing, stop and report its expected path and the prerequisite skill. Read the next incomplete task and its subtasks, criteria, dependencies, and tests. Read `AGENTS.md` and applicable rules, inspect the repository and build commands, implement only that approved task's subtasks in order, and run the required validations. Mark completed subtasks, tests, and task tracking files only after validation passes. Do not silently change requirements or expand scope; record discovered gaps as follow-up tasks. Clean up only services started by this run.
 

@@ -4,5 +4,5 @@ description: Decompose an existing PRD and TechSpec into incremental implementat
 argument-hint: --prd feature-slug
 ---
 
-Require `prd.md` and `techspec.md` under `tasks/prd-[slug]/`. Read `AGENTS.md`, applicable rules, and both documents. Inventory requirements, `CA-*` criteria, decisions, components, tests, and applicable skills. Propose up to ten tasks in dependency order and wait for approval. Then fill the task templates, create `tasks.md` and sequential `task_[num].md` files, map every criterion and test case, and report the generated files.
+Require `prd.md` and `techspec.md` under `tasks/prd-[slug]/`. If either is missing, stop and report the expected path and prerequisite skill. Read `AGENTS.md`, applicable rules, and both documents. Inventory requirements, `CA-*` criteria, decisions, components, tests, and applicable skills. Propose up to ten tasks in dependency order and wait for approval before creating or changing task files. Then fill this skill's task templates, create `tasks.md` and sequential `task_[num].md` files, map every criterion and test case, and report the generated files. This skill only creates planning artifacts; it must not modify application code.
 
